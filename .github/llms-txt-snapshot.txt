@@ -33,6 +33,7 @@
 - [Host MCP OAuth](https://docs.grok.com/build/agents-window/agent-sdk/guides/mcp-oauth.md): Authorize a private MCP server locally, constrain its tools, and choose where its credentials live.
 - [Migrate an early-alpha project](https://docs.grok.com/build/agents-window/agent-sdk/guides/migrate.md): Move a hosted Agent SDK architecture v1 project to v2 through a reviewed pull request.
 - [OpenTelemetry](https://docs.grok.com/build/agents-window/agent-sdk/guides/opentelemetry.md): Export traces, metrics, and logs to an OTLP collector and tag them per turn.
+- [Origin](https://docs.grok.com/build/agents-window/agent-sdk/guides/origin.md): Review Origin pull requests and answer comments with an agent that runs on originChannel.
 - [PagerDuty](https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty.md): Respond to PagerDuty incidents by investigating a page, following it through acknowledgement and resolution, and ignoring your own actions.
 - [Per-user MCP connections](https://docs.grok.com/build/agents-window/agent-sdk/guides/per-user-connections.md): Call Grok Build-managed MCP connectors as the signed-in person who sent the message.
 - [Slack](https://docs.grok.com/build/agents-window/agent-sdk/guides/slack.md): Wake your agent from mentions, DMs, and watched posts, then reply in the thread.
@@ -47,6 +48,7 @@
 - [Channels](https://docs.grok.com/build/agents-window/agent-sdk/reference/channels.md): Define custom channel routes, schemas, state, events, and authentication.
 - [CLI](https://docs.grok.com/build/agents-window/agent-sdk/reference/cli.md): Look up Agent SDK commands, targets, flags, outputs, and exit status.
 - [MCP connections](https://docs.grok.com/build/agents-window/agent-sdk/reference/connections.md): Pull in tools from MCP servers: remote, stdio, the signed-in Grok Build account's connectors, and peer agents.
+- [Egress IPs](https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips.md): The public IP addresses that hosted agents connect out from, for allowlists on services you run.
 - [Evals](https://docs.grok.com/build/agents-window/agent-sdk/reference/evals.md): Define eval cases, drive turns, assert trajectories, and interpret results.
 - [Extensions](https://docs.grok.com/build/agents-window/agent-sdk/reference/extensions.md): Mount a namespaced package of tools, skills, connections, and other agent capabilities, then inspect or override what it adds.
 - [Hooks](https://docs.grok.com/build/agents-window/agent-sdk/reference/hooks.md): Run code after session events for audit logs, metrics, and transcript mirrors.
