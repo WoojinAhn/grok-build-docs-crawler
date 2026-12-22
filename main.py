@@ -194,7 +194,7 @@ def main():
     parser.add_argument(
         "--output", "-o",
         default=None,
-        help="Output PDF file path (default: cursor_docs.pdf or cursor_help.pdf depending on scope)"
+        help="Output PDF file path (default: grok_build_docs.pdf or grok_build_help.pdf depending on scope)"
     )
 
     parser.add_argument(

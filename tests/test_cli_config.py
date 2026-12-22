@@ -19,7 +19,7 @@ def test_config_defaults():
     """Config() 기본값이 기대한 값과 일치한다."""
     config = Config()
     assert config.BASE_URL == "https://docs.grok.com/build"
-    assert config.OUTPUT_FILE == "cursor_docs.pdf"
+    assert config.OUTPUT_FILE == "grok_build_docs.pdf"
     assert config.LANGUAGE == "en"
     assert config.DELAY_BETWEEN_REQUESTS == 0.3
     assert config.MAX_PAGES is None

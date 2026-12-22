@@ -9,7 +9,7 @@ A Python-based web crawler that extracts content from the Grok Build (formerly C
 ## Project history and compatibility
 
 - This project started as **`cursor-docs-crawler`**, collecting the original Cursor documentation at `cursor.com/docs` and `cursor.com/help`. After Cursor became Grok Build and its docs moved, the existing repository was renamed in place. Commit history, issues, and previous releases remain in the same repository. See the [migration issue (#59)](https://github.com/WoojinAhn/grok-build-docs-crawler/issues/59) and [first restored release](https://github.com/WoojinAhn/grok-build-docs-crawler/releases/tag/docs-2026-12-03).
-- Release tags, CLI options, and the legacy PDF asset names (`cursor_docs_en.pdf`, `cursor_help_en.pdf`) are unchanged for existing links and integrations. Only Grok Build documentation is collected from the shared index.
+- Release tags and CLI options are unchanged for existing links and integrations. Generated PDF filenames now use the Grok Build naming (`grok_build_docs_en.pdf`, `grok_build_help_en.pdf`). Only Grok Build documentation is collected from the shared index.
 - Existing clones can update their remote without recloning: `git remote set-url origin https://github.com/WoojinAhn/grok-build-docs-crawler.git`.
 
 
@@ -76,7 +76,7 @@ python main.py
 # Generate help center PDF
 python main.py --scope help
 
-# Generate both PDFs (cursor_docs.pdf + cursor_help.pdf)
+# Generate both PDFs (grok_build_docs.pdf + grok_build_help.pdf)
 python main.py --scope all
 ```
 
@@ -98,7 +98,7 @@ python main.py --test --fixture
 ### Advanced Options
 ```bash
 # Specify output file
-python main.py --output my_cursor_docs.pdf
+python main.py --output my_grok_build_docs.pdf
 
 # English is the only supported language (default)
 python main.py --lang en
@@ -116,7 +116,7 @@ python main.py --verbose
 python main.py --log-file crawler.log
 
 # Combine all options
-python main.py --lang en --output cursor_docs_en.pdf --verbose --log-file test.log
+python main.py --lang en --output grok_build_docs_en.pdf --verbose --log-file test.log
 ```
 
 ### Command Line Options
@@ -233,7 +233,7 @@ grok-build-docs-crawler/
 class Config:
     SCOPE = "docs"  # "docs", "help" — controls target section
     BASE_URL = "https://docs.grok.com/build"
-    OUTPUT_FILE = "cursor_docs.pdf"
+    OUTPUT_FILE = "grok_build_docs.pdf"
     MAX_PAGES = None  # Unlimited
     DELAY_BETWEEN_REQUESTS = 0.3
     REQUEST_TIMEOUT = 30
@@ -401,8 +401,8 @@ Pre-built PDFs are available on the [Releases](https://github.com/WoojinAhn/grok
 
 Each release includes two English PDFs:
 
-- `cursor_docs_en.pdf` — technical reference
-- `cursor_help_en.pdf` — user guide and troubleshooting
+- `grok_build_docs_en.pdf` — technical reference
+- `grok_build_help_en.pdf` — user guide and troubleshooting
 
 The last Korean edition is the [`docs-2026-08-09`](https://github.com/WoojinAhn/grok-build-docs-crawler/releases/tag/docs-2026-08-09) release.
 

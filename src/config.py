@@ -17,14 +17,14 @@ class Config:
             "seed_regex": (r'https://docs\.grok\.com/build'
                            r'(?!/agents-window/help(?:/|\.md))'
                            r'(?:/[^\s)]*)?\.md'),
-            "output_file": "cursor_docs.pdf",
+            "output_file": "grok_build_docs.pdf",
             "base_url": "https://docs.grok.com/build",
         },
         "help": {
             "prefixes": ["/build/agents-window/help/"],
             "excluded_prefixes": [],
             "seed_regex": r'https://docs\.grok\.com/build/agents-window/help(?:/[^\s)]*)?\.md',
-            "output_file": "cursor_help.pdf",
+            "output_file": "grok_build_help.pdf",
             "base_url": "https://docs.grok.com/build/agents-window/help",
         },
     }
@@ -34,7 +34,7 @@ class Config:
 
     # Basic settings
     BASE_URL: str = "https://docs.grok.com/build"
-    OUTPUT_FILE: str = "cursor_docs.pdf"
+    OUTPUT_FILE: str = "grok_build_docs.pdf"
     USER_AGENT: str = "Cursor Docs Crawler 1.0"
 
     # Allowed path prefixes for crawling (URLs must start with one of these)
