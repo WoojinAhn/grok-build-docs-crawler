@@ -34,12 +34,12 @@ class TestScopeConfig:
     def test_docs_scope_output_file(self):
         config = Config()
         config.SCOPE = "docs"
-        assert config.scope_output_file == "cursor_docs.pdf"
+        assert config.scope_output_file == "grok_build_docs.pdf"
 
     def test_help_scope_output_file(self):
         config = Config()
         config.SCOPE = "help"
-        assert config.scope_output_file == "cursor_help.pdf"
+        assert config.scope_output_file == "grok_build_help.pdf"
 
     def test_docs_scope_base_url(self):
         config = Config()

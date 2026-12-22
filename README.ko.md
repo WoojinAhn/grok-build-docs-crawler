@@ -9,7 +9,7 @@ Grok Build(구 Cursor) 문서 사이트(https://docs.grok.com/build 및 https://
 ## 프로젝트 이력과 호환성
 
 - 이 프로젝트는 `cursor.com/docs`와 `cursor.com/help`를 수집하는 **`cursor-docs-crawler`**로 시작했습니다. Cursor가 Grok Build로 바뀌고 문서가 이전되면서 기존 저장소의 이름만 변경했습니다. 커밋 이력, 이슈, 이전 릴리스는 같은 저장소에 남아 있습니다. [문서 이전 이슈(#59)](https://github.com/WoojinAhn/grok-build-docs-crawler/issues/59)와 [배포 복구 후 첫 릴리스](https://github.com/WoojinAhn/grok-build-docs-crawler/releases/tag/docs-2026-12-03)에서 변경 과정을 볼 수 있습니다.
-- 기존 링크와 연동을 위해 릴리스 태그, CLI 옵션, PDF 파일명(`cursor_docs_en.pdf`, `cursor_help_en.pdf`)은 그대로 유지합니다. 공용 인덱스에서는 Grok Build 문서만 수집합니다.
+- 기존 링크와 연동을 위해 릴리스 태그와 CLI 옵션은 그대로 유지합니다. 생성 PDF 파일명은 Grok Build 네이밍(`grok_build_docs_en.pdf`, `grok_build_help_en.pdf`)을 사용합니다. 공용 인덱스에서는 Grok Build 문서만 수집합니다.
 - 기존 클론은 다시 받을 필요 없이 `git remote set-url origin https://github.com/WoojinAhn/grok-build-docs-crawler.git`으로 원격 주소만 갱신하면 됩니다.
 
 
@@ -76,7 +76,7 @@ python main.py
 # help 센터 PDF 생성
 python main.py --scope help
 
-# 둘 다 생성 (cursor_docs.pdf + cursor_help.pdf)
+# 둘 다 생성 (grok_build_docs.pdf + grok_build_help.pdf)
 python main.py --scope all
 ```
 
@@ -98,7 +98,7 @@ python main.py --test --fixture
 ### 고급 옵션
 ```bash
 # 출력 파일 지정
-python main.py --output my_cursor_docs.pdf
+python main.py --output my_grok_build_docs.pdf
 
 # 지원 언어는 영어뿐이며 기본값이다
 python main.py --lang en
@@ -116,7 +116,7 @@ python main.py --verbose
 python main.py --log-file crawler.log
 
 # 모든 옵션 조합
-python main.py --lang en --output cursor_docs_en.pdf --verbose --log-file test.log
+python main.py --lang en --output grok_build_docs_en.pdf --verbose --log-file test.log
 ```
 
 ### 명령행 옵션
@@ -233,7 +233,7 @@ grok-build-docs-crawler/
 class Config:
     SCOPE = "docs"  # "docs", "help" — 대상 섹션 제어
     BASE_URL = "https://docs.grok.com/build"
-    OUTPUT_FILE = "cursor_docs.pdf"
+    OUTPUT_FILE = "grok_build_docs.pdf"
     MAX_PAGES = None  # 무제한
     DELAY_BETWEEN_REQUESTS = 0.3
     REQUEST_TIMEOUT = 30
@@ -401,8 +401,8 @@ PDF는 [Releases](https://github.com/WoojinAhn/grok-build-docs-crawler/releases/
 
 각 릴리즈에는 영어 PDF 2개가 포함됩니다.
 
-- `cursor_docs_en.pdf` — 기술 레퍼런스
-- `cursor_help_en.pdf` — 유저 가이드 및 트러블슈팅
+- `grok_build_docs_en.pdf` — 기술 레퍼런스
+- `grok_build_help_en.pdf` — 유저 가이드 및 트러블슈팅
 
 마지막 한국어판은 [`docs-2026-08-09`](https://github.com/WoojinAhn/grok-build-docs-crawler/releases/tag/docs-2026-08-09) 릴리즈입니다.
 

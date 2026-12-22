@@ -121,7 +121,7 @@ exit 1
 def _run_release(repo: Path, bin_dir: Path, sha: str, tag: str) -> str:
     notes = repo / "notes.md"
     notes.write_text("release notes\n")
-    asset = repo / "cursor_docs_en.pdf"
+    asset = repo / "grok_build_docs_en.pdf"
     asset.write_bytes(b"%PDF-1.4\n")
     env = os.environ.copy()
     env["PATH"] = f"{bin_dir}:{env['PATH']}"
@@ -131,7 +131,7 @@ def _run_release(repo: Path, bin_dir: Path, sha: str, tag: str) -> str:
             "bash",
             str(RELEASE_SCRIPT),
             tag,
-            "Cursor Docs PDF - 2026-09-27",
+            "Grok Build Docs PDF - 2026-09-27",
             str(notes),
             str(asset),
         ],
@@ -179,7 +179,7 @@ def test_same_day_rerun_drops_local_tag_and_pins_target(tmp_path):
     assert f"release create {tag} --target {second_sha} " in create_line
     assert first_sha not in create_line
     assert "--notes-file" in create_line
-    assert "cursor_docs_en.pdf" in create_line
+    assert "grok_build_docs_en.pdf" in create_line
 
 
 def test_first_release_of_the_day_still_targets_github_sha(tmp_path):
@@ -421,11 +421,15 @@ def test_release_workflow_publishes_english_pdfs_only():
     workflow = WORKFLOW.read_text()
     assert "cursor_docs_ko.pdf" not in workflow
     assert "cursor_help_ko.pdf" not in workflow
+    assert "grok_build_docs_ko.pdf" not in workflow
+    assert "grok_build_help_ko.pdf" not in workflow
+    assert "cursor_docs_en.pdf" not in workflow
+    assert "cursor_help_en.pdf" not in workflow
     assert "docs_ko_pages" not in workflow
     assert "help_ko_pages" not in workflow
     assert "--lang ko" not in workflow
-    assert "cursor_docs_en.pdf" in workflow
-    assert "cursor_help_en.pdf" in workflow
+    assert "grok_build_docs_en.pdf" in workflow
+    assert "grok_build_help_en.pdf" in workflow
 
 
 def _language_check(tmp_path: Path, old: str, new: str) -> str:
@@ -492,6 +496,10 @@ def test_detect_workflow_flags_available_languages_before_snapshot_update():
     assert "Available languages changed" in text
     assert "cursor_docs_ko.pdf" not in text
     assert "cursor_help_ko.pdf" not in text
+    assert "cursor_docs_en.pdf" not in text
+    assert "cursor_help_en.pdf" not in text
+    assert "grok_build_docs_en.pdf" in text
+    assert "grok_build_help_en.pdf" in text
 
 
 def _run_release_with_gh(repo, bin_dir, sha, tag, gh_body):
@@ -507,7 +515,7 @@ def _run_release_with_gh(repo, bin_dir, sha, tag, gh_body):
             "bash",
             str(RELEASE_SCRIPT),
             tag,
-            "Cursor Docs PDF - 2026-09-27",
+            "Grok Build Docs PDF - 2026-09-27",
             str(notes),
         ],
         cwd=repo,

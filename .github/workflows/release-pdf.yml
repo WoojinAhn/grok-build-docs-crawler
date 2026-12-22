@@ -33,14 +33,14 @@ jobs:
 
       - name: Generate English docs PDF
         run: |
-          OUTPUT=$(python main.py --scope docs --output cursor_docs_en.pdf --lang en --verbose)
+          OUTPUT=$(python main.py --scope docs --output grok_build_docs_en.pdf --lang en --verbose)
           echo "$OUTPUT"
           PAGES=$(echo "$OUTPUT" | grep -oP 'Total pages: \K\d+' || echo "0")
           echo "docs_en_pages=$PAGES" >> "$GITHUB_ENV"
 
       - name: Generate English help PDF
         run: |
-          OUTPUT=$(python main.py --scope help --output cursor_help_en.pdf --lang en --verbose)
+          OUTPUT=$(python main.py --scope help --output grok_build_help_en.pdf --lang en --verbose)
           echo "$OUTPUT"
           PAGES=$(echo "$OUTPUT" | grep -oP 'Total pages: \K\d+' || echo "0")
           echo "help_en_pages=$PAGES" >> "$GITHUB_ENV"
@@ -142,8 +142,8 @@ jobs:
 
           get_size() { python -c "import os; print(f'{os.path.getsize(\"$1\") / (1024*1024):.1f} MB')"; }
 
-          DOCS_EN=$(get_size cursor_docs_en.pdf)
-          HELP_EN=$(get_size cursor_help_en.pdf)
+          DOCS_EN=$(get_size grok_build_docs_en.pdf)
+          HELP_EN=$(get_size grok_build_help_en.pdf)
 
           CHANGES='${{ steps.changes.outputs.summary }}'
           BODY="Auto-generated PDFs from [Grok Build documentation](https://docs.grok.com/build) and [Grok Build help](https://docs.grok.com/build/agents-window/help).
@@ -151,12 +151,12 @@ jobs:
           ### Docs (Technical Reference)
           | File | Language | Size |
           |------|----------|------|
-          | cursor_docs_en.pdf | English | ${DOCS_EN} |
+          | grok_build_docs_en.pdf | English | ${DOCS_EN} |
 
           ### Help (User Guide & Troubleshooting)
           | File | Language | Size |
           |------|----------|------|
-          | cursor_help_en.pdf | English | ${HELP_EN} |
+          | grok_build_help_en.pdf | English | ${HELP_EN} |
 
           ### Changes since last release
           ${CHANGES}
@@ -168,8 +168,8 @@ jobs:
           # Drop any leftover local tag and pin the new one to this commit.
           # scripts/recreate_release.sh also retries a 422 from tag deletion.
           bash scripts/recreate_release.sh "$TAG" "$TITLE" "$NOTES_FILE" \
-            cursor_docs_en.pdf \
-            cursor_help_en.pdf
+            grok_build_docs_en.pdf \
+            grok_build_help_en.pdf
 
       - name: Create failure issue
         if: failure()

@@ -117,7 +117,7 @@ jobs:
             "## Available languages changed" \
             "" \
             "The \`Available languages\` line in [docs.grok.com/llms.txt](https://docs.grok.com/llms.txt) changed." \
-            "Releases stay English-only (\`cursor_docs_en.pdf\`, \`cursor_help_en.pdf\`). This issue flags the locale change so it is not missed." \
+            "Releases stay English-only (\`grok_build_docs_en.pdf\`, \`grok_build_help_en.pdf\`). This issue flags the locale change so it is not missed." \
             "" \
             "**Before:** \`${OLD_LINE:-<missing>}\`" \
             "**After:** \`${NEW_LINE:-<missing>}\`" \

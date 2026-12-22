@@ -32,7 +32,7 @@ python main.py --scope docs
 # Generate help center PDF
 python main.py --scope help
 
-# Generate both PDFs (cursor_docs.pdf + cursor_help.pdf)
+# Generate both PDFs (grok_build_docs.pdf + grok_build_help.pdf)
 python main.py --scope all
 
 # Test mode with scope
@@ -110,5 +110,5 @@ Pages are sorted by URL path hierarchy with priority overrides for common doc pa
 
 - **e2e-test.yml**: Offline E2E tests on every PR (committed fixtures). Weekly cron (Sun 03:00 UTC) refreshes fixtures from live site.
 - **detect-docs-change.yml**: Daily cron (00:00 UTC) fetches `cursor.com/llms.txt`, compares with `.github/llms-txt-snapshot.txt`. If changed, commits new snapshot and triggers release workflow. A change to the `Available languages` line also opens an issue. Validates response is actual llms.txt (not bot protection HTML) before updating.
-- **release-pdf.yml**: Weekly cron (Sun 06:00 UTC) or auto-triggered by change detection. Generates 2 English PDFs (`cursor_docs_en.pdf`, `cursor_help_en.pdf`), validates page counts (min 5 for docs, 3 for help), includes section-level change summary in release notes, and creates a GitHub Release.
+- **release-pdf.yml**: Weekly cron (Sun 06:00 UTC) or auto-triggered by change detection. Generates 2 English PDFs (`grok_build_docs_en.pdf`, `grok_build_help_en.pdf`), validates page counts (min 5 for docs, 3 for help), includes section-level change summary in release notes, and creates a GitHub Release.
 - **Failure monitoring**: All workflows auto-create a `ci-failure` labeled GitHub Issue on failure with run link. Duplicate open issues get comments instead.
