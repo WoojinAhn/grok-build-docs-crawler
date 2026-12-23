@@ -337,6 +337,7 @@
 - [Reference — Third-party hooks](https://docs.grok.com/build/agents-window/reference/third-party-hooks.md)
 - [Code review — Rollouts](https://docs.grok.com/build/agents-window/rollouts.md)
 - [Customize — Rules](https://docs.grok.com/build/agents-window/rules.md)
+- [SDKs — Background commands](https://docs.grok.com/build/agents-window/sdk/background-commands.md)
 - [SDKs — Bridge](https://docs.grok.com/build/agents-window/sdk/bridge.md)
 - [SDKs — Changelog](https://docs.grok.com/build/agents-window/sdk/changelog.md)
 - [SDKs — Python](https://docs.grok.com/build/agents-window/sdk/python.md)
