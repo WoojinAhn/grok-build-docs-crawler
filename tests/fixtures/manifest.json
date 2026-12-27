@@ -141,7 +141,7 @@
       "https://docs.grok.com/build.md"
     ],
     "final_url": "https://docs.grok.com/build",
-    "saved_at": "2026-12-20T09:04:37.524235"
+    "saved_at": "2026-12-27T09:54:34.456172"
   },
   {
     "url": "https://docs.grok.com/build/agents-window/models-and-pricing",
@@ -156,8 +156,8 @@
       "https://docs.grok.com/build/agents-window/models/grok-4-6",
       "https://docs.grok.com/build/agents-window/models/grok-4-5",
       "https://docs.grok.com/build/agents-window/models/cursor-composer-2-5",
-      "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5",
-      "https://docs.grok.com/build/agents-window/models/claude-opus-5-5",
+      "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6",
+      "https://docs.grok.com/build/agents-window/models/claude-opus-5-6",
       "https://docs.grok.com/build/agents-window/models/gemini-4-carbon",
       "https://docs.grok.com/build/agents-window/models/muse-wonder",
       "https://docs.grok.com/build/agents-window/models/muse-ember-1-1",
@@ -185,7 +185,7 @@
       "https://docs.grok.com/build/agents-window/models-and-pricing.md"
     ],
     "final_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
-    "saved_at": "2026-12-20T09:04:42.104423"
+    "saved_at": "2026-12-27T09:54:39.091843"
   },
   {
     "url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
@@ -199,8 +199,8 @@
       "https://docs.grok.com/build/agents-window/models/grok-4-6",
       "https://docs.grok.com/build/agents-window/models/grok-4-5",
       "https://docs.grok.com/build/agents-window/models/cursor-composer-2-5",
-      "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5",
-      "https://docs.grok.com/build/agents-window/models/claude-opus-5-5",
+      "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6",
+      "https://docs.grok.com/build/agents-window/models/claude-opus-5-6",
       "https://docs.grok.com/build/agents-window/models/gemini-4-carbon",
       "https://docs.grok.com/build/agents-window/models/muse-wonder",
       "https://docs.grok.com/build/agents-window/models/muse-ember-1-1",
@@ -231,7 +231,7 @@
       "https://docs.grok.com/build/agents-window/account/teams/pricing.md"
     ],
     "final_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
-    "saved_at": "2026-12-20T09:04:46.611022"
+    "saved_at": "2026-12-27T09:54:43.614989"
   },
   {
     "url": "https://docs.grok.com/build/agents-window/agent/overview",
@@ -271,7 +271,7 @@
       "https://docs.grok.com/build/agents-window/agent/overview.md"
     ],
     "final_url": "https://docs.grok.com/build/agents-window/agent/overview",
-    "saved_at": "2026-12-20T09:04:51.133820"
+    "saved_at": "2026-12-27T09:54:48.166496"
   },
   {
     "url": "https://docs.grok.com/build/agents-window/agent/tools/terminal",
@@ -298,7 +298,7 @@
       "https://docs.grok.com/build/agents-window/agent/tools/terminal.md"
     ],
     "final_url": "https://docs.grok.com/build/agents-window/agent/tools/terminal",
-    "saved_at": "2026-12-20T09:04:55.634480"
+    "saved_at": "2026-12-27T09:54:52.681468"
   },
   {
     "url": "https://docs.grok.com/build/overview",
@@ -354,7 +354,7 @@
       "https://docs.grok.com/build/overview.md"
     ],
     "final_url": "https://docs.grok.com/build/overview",
-    "saved_at": "2026-12-20T09:05:00.196234"
+    "saved_at": "2026-12-27T09:54:57.247422"
   },
   {
     "url": "https://docs.grok.com/build/agents-window/api",
@@ -380,15 +380,18 @@
       "https://docs.grok.com/build/agents-window/sdk/typescript#grok-build-router",
       "https://docs.grok.com/build/agents-window/sdk/python#grok-build-router",
       "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints",
+      "https://docs.grok.com/build/agents-window/security/api-keys#fine-grained-and-legacy-keys",
       "https://docs.grok.com/build/agents-window/account/enterprise/service-accounts",
       "https://docs.grok.com/build/agents-window/api/origin#authentication",
       "https://docs.grok.com/build/agents-window/cloud-agent/api/v0",
+      "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints#archive-an-agent",
+      "https://docs.grok.com/build/agents-window/sdk/typescript#errors",
       "https://docs.grok.com/build/agents-window/agent-sdk/changelog",
       "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints",
       "https://docs.grok.com/build/agents-window/api.md"
     ],
     "final_url": "https://docs.grok.com/build/agents-window/api",
-    "saved_at": "2026-12-20T09:05:04.757568"
+    "saved_at": "2026-12-27T09:55:01.843002"
   },
   {
     "url": "https://docs.grok.com/build/agents-window/agent/security",
@@ -420,7 +423,7 @@
       "https://docs.grok.com/build/agents-window/agent/security.md"
     ],
     "final_url": "https://docs.grok.com/build/agents-window/agent/security",
-    "saved_at": "2026-12-20T09:05:09.257152"
+    "saved_at": "2026-12-27T09:55:06.359732"
   },
   {
     "url": "https://docs.grok.com/build/agents-window/rules",
@@ -454,7 +457,7 @@
       "https://docs.grok.com/build/agents-window/rules.md"
     ],
     "final_url": "https://docs.grok.com/build/agents-window/rules",
-    "saved_at": "2026-12-20T09:05:13.799337"
+    "saved_at": "2026-12-27T09:55:10.931555"
   },
   {
     "url": "https://docs.grok.com/build/agents-window/enterprise",
@@ -519,6 +522,6 @@
       "https://docs.grok.com/build/agents-window/enterprise.md"
     ],
     "final_url": "https://docs.grok.com/build/agents-window/enterprise",
-    "saved_at": "2026-12-20T09:05:18.306973"
+    "saved_at": "2026-12-27T09:55:15.520501"
   }
 ]
