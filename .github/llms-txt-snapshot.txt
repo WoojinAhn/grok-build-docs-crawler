@@ -56,7 +56,7 @@
 - [Hosted route results](https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results.md): Read the session a hosted custom route started: the 202 fields, the events route, shared session keys, status values, and limits.
 - [HTTP API](https://docs.grok.com/build/agents-window/agent-sdk/reference/http-api.md): Public session, discovery, and channel routes callers use.
 - [Instructions](https://docs.grok.com/build/agents-window/agent-sdk/reference/instructions.md): The always-on system prompt: authoring forms, how a local turn and a turn in the cloud receive it, and what makes instructions hold up.
-- [Limits](https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md): How many deployments and deploys a team can have on Grok Build-managed hosting, and the error a deploy returns at the cap.
+- [Limits](https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md): How many deployments and deploys a team can have on Grok Build-managed hosting, how many sessions one deployment runs at once, and what happens at each cap.
 - [Memory](https://docs.grok.com/build/agents-window/agent-sdk/reference/memory.md): Save every turn so later sessions can recall it, per user, per channel, or in one shared journal.
 - [Playground](https://docs.grok.com/build/agents-window/agent-sdk/reference/playground.md): The built-in web UI: chat with streaming, Try buttons and slash commands, session replay, and dev-mode dispatch.
 - [Project layout](https://docs.grok.com/build/agents-window/agent-sdk/reference/project-layout.md): The canonical bot/ folder layout and its path-derived naming rules.
@@ -93,7 +93,7 @@
 - [APIs — Origin API — Migration API](https://docs.grok.com/build/agents-window/api/origin/migrations.md)
 - [Code review — PR routing and approval](https://docs.grok.com/build/agents-window/approval-agents.md)
 - [Code review — Bugbot](https://docs.grok.com/build/agents-window/bugbot.md)
-- [Models and pricing — Bugbot legacy pricing](https://docs.grok.com/build/agents-window/bugbot/legacy-pricing.md)
+- [Models and pricing — Legacy Grok Build plans — Bugbot legacy pricing](https://docs.grok.com/build/agents-window/bugbot/legacy-pricing.md)
 - [Cloud Agents — Overview](https://docs.grok.com/build/agents-window/cloud-agent.md)
 - [APIs — Cloud Agents API](https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints.md)
 - [APIs — Cloud Agents API — v0 API](https://docs.grok.com/build/agents-window/cloud-agent/api/v0.md)
@@ -296,6 +296,7 @@
 - [Models and pricing — Grok 4.5](https://docs.grok.com/build/agents-window/models/grok-4-5.md)
 - [Models and pricing — Grok 4.6](https://docs.grok.com/build/agents-window/models/grok-4-6.md)
 - [Models and pricing — Grok 4.7](https://docs.grok.com/build/agents-window/models/grok-4-7.md)
+- [Models and pricing — Grok 5 Beta](https://docs.grok.com/build/agents-window/models/grok-5-beta.md)
 - [Models and pricing — Muse Ember 1.1](https://docs.grok.com/build/agents-window/models/muse-ember-1-1.md)
 - [Models and pricing — Muse Wonder](https://docs.grok.com/build/agents-window/models/muse-wonder.md)
 - [Origin — Overview](https://docs.grok.com/build/agents-window/origin.md)
